@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Cerrar Sesión | Pediatalk</title>
+  
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: #f8f9fa;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* HEADER PERSONALIZADO (Igual al tuyo pero responsive) */
+    .header-custom {
+      background-color: #c6e2f5;
+      padding: 10px 20px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    }
+
+    .logo-text {
+      font-size: 20px; 
+      font-weight: 700; 
+      color: #333;
+      text-decoration: none;
+    }
+
+    .contact-info {
+      font-size: 14px;
+      color: #555;
+    }
+    
+    .contact-item {
+        margin-left: 15px;
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+        text-decoration: none;
+        color: #444;
+    }
+
+    /* CONTENIDO CENTRAL */
+    .main-content {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 20px;
+    }
+
+    .logout-card {
+      background: white;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+      max-width: 500px;
+      width: 100%;
+      text-align: center;
+      padding: 40px;
+      border-top: 5px solid #dc3545; /* Línea roja de advertencia */
+    }
+
+    .warning-icon {
+      font-size: 50px;
+      color: #dc3545;
+      margin-bottom: 20px;
+      animation: pulse 2s infinite;
+    }
+
+    .btn-custom {
+      padding: 10px 30px;
+      border-radius: 50px;
+      font-weight: 600;
+      transition: 0.3s;
+      min-width: 120px;
+    }
+
+    .promo-img {
+      margin-top: 30px;
+      max-width: 100%;
+      height: auto;
+      border-radius: 10px;
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.1); }
+      100% { transform: scale(1); }
+    }
+
+    /* Ocultar contactos en celular para que no se rompa el diseño */
+    @media (max-width: 768px) {
+        .contact-info { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="header-custom d-flex justify-content-between align-items-center">
+    <div class="d-flex align-items-center gap-2">
+      <img src="../assets/logo.png" alt="Logo" width="40" onerror="this.src='https://img.icons8.com/color/48/heart-health.png'">
+      <a href="inicio.php" class="logo-text">Pediatalk</a>
+    </div>
+
+    <div class="contact-info d-none d-md-flex align-items-center">
+      <div class="contact-item">
+        <i class="fas fa-envelope"></i> Pediatalk@gmail.co
+      </div>
+      <div class="contact-item">
+        <i class="fas fa-map-marker-alt text-primary"></i> Ubicación
+      </div>
+      <div class="contact-item">
+        <i class="fab fa-whatsapp text-success fs-5"></i> 442-679-9313
+      </div>
+    </div>
+  </header>
+
+  <div class="main-content">
+    <div class="logout-card">
+      
+      <div class="warning-icon">
+        <i class="fas fa-exclamation-circle"></i>
+      </div>
+
+      <h2 class="mb-3 fw-bold">¿Deseas cerrar sesión?</h2>
+      <p class="text-muted mb-4">Tendrás que ingresar tus datos nuevamente para acceder a tu perfil.</p>
+
+      <div class="d-flex justify-content-center gap-3">
+        <button onclick="history.back()" class="btn btn-outline-secondary btn-custom">
+            Cancelar
+        </button>
+
+        <a href="logout.php" class="btn btn-danger btn-custom text-white">
+            <i class="fas fa-sign-out-alt"></i> Sí, salir
+        </a>
+      </div>
+
+      <div class="mt-4">
+          <img src="publicidad6.png" class="promo-img" alt="Publicidad Pediatalk" onerror="this.style.display='none'">
+      </div>
+
+    </div>
+  </div>
+
+</body>
+</html>
